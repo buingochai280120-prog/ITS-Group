@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<viewsettings>
+    <scheme name="greenwave_demo">
+        <opengl antialiase="1"/>
+        <background backgroundColor="255,255,255" showGrid="0"/>
+        <vehicles vehicleMode="0" vehicleQuality="2"
+                  vehicle_exaggeration="5.00" vehicle_constantSize="0" showBlinker="1"
+                  vehicleName_show="0"/>
+        <junctions junctionMode="0" junctionName_show="0" drawLinkTLIndex_show="0"
+                   drawLinkJunctionIndex_show="0"/>
+        <pois poi_exaggeration="1.00" poi_constantSize="0"
+              poiName_show="1" poiName_size="56" poiName_color="20,20,20"
+              poiName_constantSize="1"/>
+        <edges laneEdgeMode="0" laneShowBorders="1" showLinkDecals="1" showLinkRules="1"
+               edgeName_show="0" streetName_show="0">
+            <colorScheme name="uniform">
+                <entry color="110,110,110" name="road"/>
+            </colorScheme>
+        </edges>
+    </scheme>
+    <delay value="80"/>
+    <viewport zoom="95.0" x="1050.0" y="60.0"/>
+</viewsettings>
